@@ -1,0 +1,22 @@
+REPORT ON TASK-2:
+
+-> OBJECTIVE
+
+To examine a sample phishing email and identify characteristics that indicate it's malicious or deceptive. This involves analyzing the sender, headers, links, language, and any attachments.
+
+
+-> Sample Email Overview
+
+Subject: SAWiT Monthly Buzz – fresh insights, straight to your inbox
+
+Sender Address: Srishti at SAWiT <support@sawitnetwork.com>
+
+Date Received: 15 Jul 2025
+
+Links in Email: fwdkim.sawitnetwork.com, unnati@kalido.me 
+
+-> Header Analysis Results
+
+Using online header analyzers (MxToolbox)
+
+

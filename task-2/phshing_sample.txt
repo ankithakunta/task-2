@@ -1,0 +1,1336 @@
+Delivered-To: ankithakunta2006@gmail.com
+Received: by 2002:a05:7301:290f:b0:183:64cc:c11c with SMTP id hh15csp823315dyb;
+        Wed, 30 Jul 2025 18:18:55 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IHejdtcymhV+4T5Ie2LTARTA6kN+STxxFDAHMDYsVWKphBRb56gmaTva2bP7g+YJ/Uu9PV2
+X-Received: by 2002:a17:902:d506:b0:240:50ef:2f00 with SMTP id d9443c01a7336-24096ae6d51mr77078745ad.26.1753924734888;
+        Wed, 30 Jul 2025 18:18:54 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1753924734; cv=none;
+        d=google.com; s=arc-20240605;
+        b=a7HyrEMP70Z6Sefhb6We8N/SBcMwF4MzfjfVD5pKkDJIF8I88W4MvAnql5mv0yCogM
+         KwBAHmhJ2Vmv0b880Qntd9Ax4ZGeQTPKHrgZa9prZgp4/QZtf4d90AmRZluG8yZtlsNt
+         qp6B71M87Z0uMC0SdU9o7igKSiS8565Ghq7BKZeMctYpRa5v8cSQcas94v+3LHgDrevP
+         hvBCP4HLazM+wla+wa7f52hl0y/895r68ztIdc7K02UWnyAPXsc1QXoYFv+W/UqiVP6F
+         4aLJ7+uaKRj5LGhowS8xYiGizkzmGs9MWBeroPtoLba/nrZNZGrStpxjWuJuPqcTURGp
+         Afjg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:reply-to:sender:list-unsubscribe-post:list-unsubscribe
+         :mime-version:subject:message-id:to:from:date:dkim-signature
+         :dkim-signature;
+        bh=GfJ85TwcrSWZTNhZck7YP9ijmF+BBRvywK5bXCGg0bQ=;
+        fh=EPJblrcaXt2oyDTIt/oM1D7KEbyDfJrruqlCKrlH8pE=;
+        b=H4c7XhExHRu+FdeQ1CtiJysDz8SyxFHkUXqTh3Dg9rRv8uGpiQTqsqfg9s30MxU//c
+         9j5uTSEU5hOkAKWC0OaGy+ta+LxDVKhHhvrlidJDuZARCdOjX2wjUpW3tpBnCaLy4JPR
+         nRlWTkuDpVj6cUfLyQ+GxFxeV9ixnksJpevNog+LklxzLQcCdqJ49lNuyjWyGWtt0ata
+         4ZTw28wVWOCUpIzF7ygLRiSdXeBEJ65HxeBci7RVU8HLbqFparbYWKXrB1SOTDOGmG4z
+         7YOPBZzNcekD0luPqeCCE92rqBTHBPA23ToLayDS/AgI3kS0qSSPp+Pz4oaMGDBqDIje
+         iIAQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@emails.futureskillsprime.in header.s=12178 header.b=Gl5M+h4p;
+       dkim=pass header.i=@mail12.sender.zcmpin.net header.s=k1 header.b=K0mppKzL;
+       spf=pass (google.com: domain of bounce_60033168450+a.12d8e64cb6cf2ed2_vw6@mail11.sender.zcmpin.net designates 103.103.198.37 as permitted sender) smtp.mailfrom=bounce_60033168450+a.12d8e64cb6cf2ed2_vw6@mail11.sender.zcmpin.net;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=futureskillsprime.in
+Return-Path: <bounce_60033168450+a.12d8e64cb6cf2ed2_vw6@mail11.sender.zcmpin.net>
+Received: from sender37.psin1.zcsend.in (sender37.psin1.zcsend.in. [103.103.198.37])
+        by mx.google.com with ESMTPS id d9443c01a7336-241d19d7e74si4840085ad.471.2025.07.30.18.18.54
+        for <ankithakunta2006@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Wed, 30 Jul 2025 18:18:54 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounce_60033168450+a.12d8e64cb6cf2ed2_vw6@mail11.sender.zcmpin.net designates 103.103.198.37 as permitted sender) client-ip=103.103.198.37;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@emails.futureskillsprime.in header.s=12178 header.b=Gl5M+h4p;
+       dkim=pass header.i=@mail12.sender.zcmpin.net header.s=k1 header.b=K0mppKzL;
+       spf=pass (google.com: domain of bounce_60033168450+a.12d8e64cb6cf2ed2_vw6@mail11.sender.zcmpin.net designates 103.103.198.37 as permitted sender) smtp.mailfrom=bounce_60033168450+a.12d8e64cb6cf2ed2_vw6@mail11.sender.zcmpin.net;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=futureskillsprime.in
+Received: from 10.220.57.230 by sender37.psin1.zcsend.in with SMTP id 175392380606577039; Thu, 31 Jul 2025 06:33:26 +0530
+DKIM-Signature: a=rsa-sha256; b=Gl5M+h4pxUnrJ98abrhv3S4Y3usgXM0I4w2YGfZBlIVPG/c2Z9z39GjaqWxEgo24uA9K3NViHgYswL4F6Ggz+ANJYtvcPEizr7Zhq5B5DqURZ618D6RCR6u+FXlzVv4ARR37kdM63XGl9T/ZqOSR3XcZcqe2/kTnwaDs3DOd+4M=; c=simple/simple; s=12178; d=emails.futureskillsprime.in; v=1; bh=b/bgPkeoJ8HTDzjllRRBOYdBkA5nC91MzznwDj/bVYQ=; h=date:date:from:from:to:to:message-id:subject:subject:mime-version:content-type:list-unsubscribe:list-unsubscribe:list-unsubscribe-post:x-csa-complaints;
+DKIM-Signature: a=rsa-sha256; b=K0mppKzLThl77EsMvep+Jai4kRx89IEk8WAAI1IMaC62wLwo4eXKt1ktIlg9YRKacotpngDvR1TwVlaexbPnflqLML5heiTmrrWlLTEcRZ+qzrJTdOxPENX43nJkAfL5lPZE5CobMcu5j1GZuNgujRR5Wzyc9TZx5n36/ZTPg7c=; c=simple/simple; s=k1; d=mail12.sender.zcmpin.net; v=1; bh=b/bgPkeoJ8HTDzjllRRBOYdBkA5nC91MzznwDj/bVYQ=; h=date:date:from:from:to:to:message-id:subject:subject:mime-version:content-type:list-unsubscribe:list-unsubscribe:list-unsubscribe-post:x-csa-complaints;
+Date: Thu, 31 Jul 2025 06:33:26 +0530 (IST)
+From: FutureSkills Prime <learner@futureskillsprime.in>
+To: ankithakunta2006@gmail.com
+Message-ID: <zcb.3z72e5314e484b84c2758fbeb29235d6956e215b60c7026388b16aeffec78503c2.12d8e64cb6cf2ed2.1753923806060@mail11.sender.zcmpin.net>
+Subject: Hack, Learn & Get a Chance to Win Cash Prize
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="----=_Part_3045565_1576958311.1753923806059"
+List-Unsubscribe: <https://ftuwy-zc1.maillist-manage.in/ua/optout?od=3z72e5314e484b84c2758fbeb29235d6956e215b60c7026388b16aeffec78503c2&rd=12d8e64cb6cf2ed2&sd=12d8e64cb6c6fc87&n=11699e4c1edd756>,<mailto:leave_60033168450+12d8e64cb6cf2ed2_12d8e64cb6c6fc87@zcsend.in>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-CSA-Complaints: csa-complaints@eco.de
+Sender: learner@emails.futureskillsprime.in
+Reply-To: learner@futureskillsprime.in
+Feedback-ID: c12d8e64cb67e9547:z1dfa417442:s1a3b642332359
+X-JID: 3z72e5314e484b84c2758fbeb29235d6956e215b60c7026388b16aeffec78503c2.12d8e64cb67e9547
+X-campaignid: zohocampaigns.3z72e5314e484b84c2758fbeb29235d6956e215b60c7026388b16aeffec78503c2.zcb.12d8e64cb6cf2ed2.11699e4c1edd756
+X-Zoho-RID: zohocampaigns.3z72e5314e484b84c2758fbeb29235d6956e215b60c7026388b16aeffec78503c2.zcb.12d8e64cb6cf2ed2.11699e4c1edd756
+X-Mailer: Zoho Marketing Automation
+X-Report-Abuse: <Please send a copy of this message along with header to abuse+3z72e5314e484b84c2758fbeb29235d6956e215b60c7026388b16aeffec78503c2_zcb_12d8e64cb6cf2ed2@zohocampaigns.in>, <https://ftuwy-zc1.maillist-manage.in/campaigns/ReportAbuse.zc?od=3z72e5314e484b84c2758fbeb29235d6956e215b60c7026388b16aeffec78503c2&rd=12d8e64cb6cf2ed2&sd=12d8e64cb6c6fc87&n=11699e4c1edd756>
+
+------=_Part_3045565_1576958311.1753923806059
+Content-Type: text/plain;charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+=20
+=20
+=C2=A0 =20
+=20
+ https://www.hackerearth.com/challenges/hackathon/infinite-impact-one-platf=
+orm-to-build-whats-next-theme-1/  =20
+
+
+
+
+----------------------------------------------------------------------
+This email was sent by learner@futureskillsprime.in to ankithakunta2006@gma=
+il.com
+
+Not interested? Unsubscribe - https://ftuwy-zc1.maillist-manage.in/ua/optou=
+t?od=3D3z72e5314e484b84c2758fbeb29235d6956e215b60c7026388b16aeffec78503c2&r=
+d=3D12d8e64cb6cf2ed2&sd=3D12d8e64cb6c6fc87&n=3D11699e4c1edd756
+
+Update profile -  https://ftuwy-zc1.maillist-manage.in/ua/upc?upd=3D12d8e64=
+cb2cb4eb7&r=3D12d8e64cb6cf2ed2&n=3D11699e4c1edd756&od=3D3z72e5314e484b84c27=
+58fbeb29235d6956e215b60c7026388b16aeffec78503c2&r=3D12d8e64cb6cf2ed2&n=3D11=
+699e4c1edd756&od=3D3z72e5314e484b84c2758fbeb29235d6956e215b60c7026388b16aef=
+fec78503c2
+  =20
+
+
+
+  |  =20
+
+
+
+Our Privacy policy [  ] and Terms of use. [  ]=20
+
+------=_Part_3045565_1576958311.1753923806059
+Content-Type: text/html;charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html xmlns=3D"http://www.w3.org/TR/REC-html40" xmlns:m=3D"http://schemas.m=
+icrosoft.com/office/2004/12/omml" xmlns:o=3D"urn:schemas-microsoft-com:offi=
+ce:office" xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:w=3D"urn:schemas=
+-microsoft-com:office:word"><head><!--[if gte mso 15]><xml><o:OfficeDocumen=
+tSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocum=
+entSettings></xml><![endif]--><!--[if gte mso 15]><xml><o:OfficeDocumentSet=
+tings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentS=
+ettings></xml><![endif]-->
+=20
+ <title>Hack, Learn & Get a Chance to Win Cash Prize</title><meta content=
+=3D"Word.Document" name=3D"ProgId">
+ <meta content=3D"Microsoft Word 15" name=3D"Generator">
+ <meta content=3D"Microsoft Word 15" name=3D"Originator">
+=20
+=20
+ <!--[if !mso]>
+ <style>
+ v\:* {behavior:url(#default#VML);}
+ o\:* {behavior:url(#default#VML);}
+ w\:* {behavior:url(#default#VML);}
+ .shape {behavior:url(#default#VML);}
+ </style>
+ <![endif]-->
+=20
+=20
+ <!--[if gte mso 9]><xml>
+  <w:WordDocument>
+   <w:Zoom>0</w:Zoom>
+   <w:DocumentKind>DocumentEmail</w:DocumentKind>
+   <w:TrackMoves/>
+   <w:TrackFormatting/>
+   <w:ValidateAgainstSchemas/>
+   <w:SaveIfXMLInvalid>false</w:SaveIfXMLInvalid>
+   <w:IgnoreMixedContent>false</w:IgnoreMixedContent>
+   <w:AlwaysShowPlaceholderText>false</w:AlwaysShowPlaceholderText>
+   <w:DoNotPromoteQF/>
+   <w:LidThemeOther>EN-IN</w:LidThemeOther>
+   <w:LidThemeAsian>X-NONE</w:LidThemeAsian>
+   <w:LidThemeComplexScript>X-NONE</w:LidThemeComplexScript>
+   <w:Compatibility>
+    <w:DoNotExpandShiftReturn/>
+    <w:BreakWrappedTables/>
+    <w:SnapToGridInCell/>
+    <w:WrapTextWithPunct/>
+    <w:UseAsianBreakRules/>
+    <w:DontGrowAutofit/>
+    <w:SplitPgBreakAndParaMark/>
+    <w:EnableOpenTypeKerning/>
+    <w:DontFlipMirrorIndents/>
+    <w:OverrideTableStyleHps/>
+   </w:Compatibility>
+   <w:BrowserLevel>MicrosoftInternetExplorer4</w:BrowserLevel>
+   <m:mathPr>
+    <m:mathFont m:val=3D"Cambria Math"/>
+    <m:brkBin m:val=3D"before"/>
+    <m:brkBinSub m:val=3D"&#45;-"/>
+    <m:smallFrac m:val=3D"off"/>
+    <m:dispDef/>
+    <m:lMargin m:val=3D"0"/>
+    <m:rMargin m:val=3D"0"/>
+    <m:defJc m:val=3D"centerGroup"/>
+    <m:wrapIndent m:val=3D"1440"/>
+    <m:intLim m:val=3D"subSup"/>
+    <m:naryLim m:val=3D"undOvr"/>
+   </m:mathPr></w:WordDocument>
+ </xml><![endif]--><!--[if gte mso 9]><xml>
+  <w:LatentStyles DefLockedState=3D"false" DefUnhideWhenUsed=3D"false"
+   DefSemiHidden=3D"false" DefQFormat=3D"false" DefPriority=3D"99"
+   LatentStyleCount=3D"376">
+   <w:LsdException Locked=3D"false" Priority=3D"0" QFormat=3D"true" Name=3D=
+"Normal"/>
+   <w:LsdException Locked=3D"false" Priority=3D"9" QFormat=3D"true" Name=3D=
+"heading 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"9" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" QFormat=3D"true" Name=3D"heading 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"9" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" QFormat=3D"true" Name=3D"heading 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"9" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" QFormat=3D"true" Name=3D"heading 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"9" QFormat=3D"true" Name=3D=
+"heading 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"9" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" QFormat=3D"true" Name=3D"heading 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"9" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" QFormat=3D"true" Name=3D"heading 7"/>
+   <w:LsdException Locked=3D"false" Priority=3D"9" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" QFormat=3D"true" Name=3D"heading 8"/>
+   <w:LsdException Locked=3D"false" Priority=3D"9" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" QFormat=3D"true" Name=3D"heading 9"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"index 1"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"index 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"index 3"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"index 4"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"index 5"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"index 6"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"index 7"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"index 8"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"index 9"/>
+   <w:LsdException Locked=3D"false" Priority=3D"39" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" Name=3D"toc 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"39" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" Name=3D"toc 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"39" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" Name=3D"toc 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"39" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" Name=3D"toc 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"39" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" Name=3D"toc 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"39" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" Name=3D"toc 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"39" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" Name=3D"toc 7"/>
+   <w:LsdException Locked=3D"false" Priority=3D"39" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" Name=3D"toc 8"/>
+   <w:LsdException Locked=3D"false" Priority=3D"39" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" Name=3D"toc 9"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Normal Indent"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"footnote text"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"annotation text"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"header"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"footer"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"index heading"/>
+   <w:LsdException Locked=3D"false" Priority=3D"35" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" QFormat=3D"true" Name=3D"caption"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"table of figures"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"envelope address"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"envelope return"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"footnote reference"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"annotation reference"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"line number"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"page number"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"endnote reference"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"endnote text"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"table of authorities"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"macro"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"toa heading"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List Bullet"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List Number"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List 3"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List 4"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List 5"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List Bullet 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List Bullet 3"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List Bullet 4"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List Bullet 5"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List Number 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List Number 3"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List Number 4"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List Number 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"10" QFormat=3D"true" Name=
+=3D"Title"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Closing"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Signature"/>
+   <w:LsdException Locked=3D"false" Priority=3D"1" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" Name=3D"Default Paragraph Font"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Body Text"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Body Text Indent"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List Continue"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List Continue 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List Continue 3"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List Continue 4"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"List Continue 5"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Message Header"/>
+   <w:LsdException Locked=3D"false" Priority=3D"11" QFormat=3D"true" Name=
+=3D"Subtitle"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Salutation"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Date"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Body Text First Indent"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Body Text First Indent 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Note Heading"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Body Text 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Body Text 3"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Body Text Indent 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Body Text Indent 3"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Block Text"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Hyperlink"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"FollowedHyperlink"/>
+   <w:LsdException Locked=3D"false" Priority=3D"22" QFormat=3D"true" Name=
+=3D"Strong"/>
+   <w:LsdException Locked=3D"false" Priority=3D"20" QFormat=3D"true" Name=
+=3D"Emphasis"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Document Map"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Plain Text"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"E-mail Signature"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"HTML Top of Form"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"HTML Bottom of Form"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Normal (Web)"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"HTML Acronym"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"HTML Address"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"HTML Cite"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"HTML Code"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"HTML Definition"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"HTML Keyboard"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"HTML Preformatted"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"HTML Sample"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"HTML Typewriter"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"HTML Variable"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Normal Table"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"annotation subject"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"No List"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Outline List 1"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Outline List 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Outline List 3"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Simple 1"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Simple 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Simple 3"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Classic 1"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Classic 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Classic 3"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Classic 4"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Colorful 1"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Colorful 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Colorful 3"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Columns 1"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Columns 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Columns 3"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Columns 4"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Columns 5"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Grid 1"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Grid 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Grid 3"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Grid 4"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Grid 5"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Grid 6"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Grid 7"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Grid 8"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table List 1"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table List 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table List 3"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table List 4"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table List 5"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table List 6"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table List 7"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table List 8"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table 3D effects 1"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table 3D effects 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table 3D effects 3"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Contemporary"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Elegant"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Professional"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Subtle 1"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Subtle 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Web 1"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Web 2"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Web 3"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Balloon Text"/>
+   <w:LsdException Locked=3D"false" Priority=3D"39" Name=3D"Table Grid"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Table Theme"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" Name=3D"Placeholder=
+ Text"/>
+   <w:LsdException Locked=3D"false" Priority=3D"1" QFormat=3D"true" Name=3D=
+"No Spacing"/>
+   <w:LsdException Locked=3D"false" Priority=3D"60" Name=3D"Light Shading"/=
+>
+   <w:LsdException Locked=3D"false" Priority=3D"61" Name=3D"Light List"/>
+   <w:LsdException Locked=3D"false" Priority=3D"62" Name=3D"Light Grid"/>
+   <w:LsdException Locked=3D"false" Priority=3D"63" Name=3D"Medium Shading =
+1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"64" Name=3D"Medium Shading =
+2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"65" Name=3D"Medium List 1"/=
+>
+   <w:LsdException Locked=3D"false" Priority=3D"66" Name=3D"Medium List 2"/=
+>
+   <w:LsdException Locked=3D"false" Priority=3D"67" Name=3D"Medium Grid 1"/=
+>
+   <w:LsdException Locked=3D"false" Priority=3D"68" Name=3D"Medium Grid 2"/=
+>
+   <w:LsdException Locked=3D"false" Priority=3D"69" Name=3D"Medium Grid 3"/=
+>
+   <w:LsdException Locked=3D"false" Priority=3D"70" Name=3D"Dark List"/>
+   <w:LsdException Locked=3D"false" Priority=3D"71" Name=3D"Colorful Shadin=
+g"/>
+   <w:LsdException Locked=3D"false" Priority=3D"72" Name=3D"Colorful List"/=
+>
+   <w:LsdException Locked=3D"false" Priority=3D"73" Name=3D"Colorful Grid"/=
+>
+   <w:LsdException Locked=3D"false" Priority=3D"60" Name=3D"Light Shading A=
+ccent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"61" Name=3D"Light List Acce=
+nt 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"62" Name=3D"Light Grid Acce=
+nt 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"63" Name=3D"Medium Shading =
+1 Accent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"64" Name=3D"Medium Shading =
+2 Accent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"65" Name=3D"Medium List 1 A=
+ccent 1"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" Name=3D"Revision"/>
+   <w:LsdException Locked=3D"false" Priority=3D"34" QFormat=3D"true"
+    Name=3D"List Paragraph"/>
+   <w:LsdException Locked=3D"false" Priority=3D"29" QFormat=3D"true" Name=
+=3D"Quote"/>
+   <w:LsdException Locked=3D"false" Priority=3D"30" QFormat=3D"true"
+    Name=3D"Intense Quote"/>
+   <w:LsdException Locked=3D"false" Priority=3D"66" Name=3D"Medium List 2 A=
+ccent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"67" Name=3D"Medium Grid 1 A=
+ccent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"68" Name=3D"Medium Grid 2 A=
+ccent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"69" Name=3D"Medium Grid 3 A=
+ccent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"70" Name=3D"Dark List Accen=
+t 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"71" Name=3D"Colorful Shadin=
+g Accent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"72" Name=3D"Colorful List A=
+ccent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"73" Name=3D"Colorful Grid A=
+ccent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"60" Name=3D"Light Shading A=
+ccent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"61" Name=3D"Light List Acce=
+nt 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"62" Name=3D"Light Grid Acce=
+nt 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"63" Name=3D"Medium Shading =
+1 Accent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"64" Name=3D"Medium Shading =
+2 Accent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"65" Name=3D"Medium List 1 A=
+ccent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"66" Name=3D"Medium List 2 A=
+ccent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"67" Name=3D"Medium Grid 1 A=
+ccent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"68" Name=3D"Medium Grid 2 A=
+ccent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"69" Name=3D"Medium Grid 3 A=
+ccent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"70" Name=3D"Dark List Accen=
+t 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"71" Name=3D"Colorful Shadin=
+g Accent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"72" Name=3D"Colorful List A=
+ccent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"73" Name=3D"Colorful Grid A=
+ccent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"60" Name=3D"Light Shading A=
+ccent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"61" Name=3D"Light List Acce=
+nt 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"62" Name=3D"Light Grid Acce=
+nt 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"63" Name=3D"Medium Shading =
+1 Accent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"64" Name=3D"Medium Shading =
+2 Accent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"65" Name=3D"Medium List 1 A=
+ccent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"66" Name=3D"Medium List 2 A=
+ccent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"67" Name=3D"Medium Grid 1 A=
+ccent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"68" Name=3D"Medium Grid 2 A=
+ccent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"69" Name=3D"Medium Grid 3 A=
+ccent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"70" Name=3D"Dark List Accen=
+t 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"71" Name=3D"Colorful Shadin=
+g Accent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"72" Name=3D"Colorful List A=
+ccent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"73" Name=3D"Colorful Grid A=
+ccent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"60" Name=3D"Light Shading A=
+ccent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"61" Name=3D"Light List Acce=
+nt 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"62" Name=3D"Light Grid Acce=
+nt 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"63" Name=3D"Medium Shading =
+1 Accent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"64" Name=3D"Medium Shading =
+2 Accent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"65" Name=3D"Medium List 1 A=
+ccent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"66" Name=3D"Medium List 2 A=
+ccent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"67" Name=3D"Medium Grid 1 A=
+ccent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"68" Name=3D"Medium Grid 2 A=
+ccent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"69" Name=3D"Medium Grid 3 A=
+ccent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"70" Name=3D"Dark List Accen=
+t 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"71" Name=3D"Colorful Shadin=
+g Accent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"72" Name=3D"Colorful List A=
+ccent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"73" Name=3D"Colorful Grid A=
+ccent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"60" Name=3D"Light Shading A=
+ccent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"61" Name=3D"Light List Acce=
+nt 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"62" Name=3D"Light Grid Acce=
+nt 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"63" Name=3D"Medium Shading =
+1 Accent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"64" Name=3D"Medium Shading =
+2 Accent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"65" Name=3D"Medium List 1 A=
+ccent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"66" Name=3D"Medium List 2 A=
+ccent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"67" Name=3D"Medium Grid 1 A=
+ccent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"68" Name=3D"Medium Grid 2 A=
+ccent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"69" Name=3D"Medium Grid 3 A=
+ccent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"70" Name=3D"Dark List Accen=
+t 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"71" Name=3D"Colorful Shadin=
+g Accent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"72" Name=3D"Colorful List A=
+ccent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"73" Name=3D"Colorful Grid A=
+ccent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"60" Name=3D"Light Shading A=
+ccent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"61" Name=3D"Light List Acce=
+nt 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"62" Name=3D"Light Grid Acce=
+nt 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"63" Name=3D"Medium Shading =
+1 Accent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"64" Name=3D"Medium Shading =
+2 Accent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"65" Name=3D"Medium List 1 A=
+ccent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"66" Name=3D"Medium List 2 A=
+ccent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"67" Name=3D"Medium Grid 1 A=
+ccent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"68" Name=3D"Medium Grid 2 A=
+ccent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"69" Name=3D"Medium Grid 3 A=
+ccent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"70" Name=3D"Dark List Accen=
+t 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"71" Name=3D"Colorful Shadin=
+g Accent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"72" Name=3D"Colorful List A=
+ccent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"73" Name=3D"Colorful Grid A=
+ccent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"19" QFormat=3D"true"
+    Name=3D"Subtle Emphasis"/>
+   <w:LsdException Locked=3D"false" Priority=3D"21" QFormat=3D"true"
+    Name=3D"Intense Emphasis"/>
+   <w:LsdException Locked=3D"false" Priority=3D"31" QFormat=3D"true"
+    Name=3D"Subtle Reference"/>
+   <w:LsdException Locked=3D"false" Priority=3D"32" QFormat=3D"true"
+    Name=3D"Intense Reference"/>
+   <w:LsdException Locked=3D"false" Priority=3D"33" QFormat=3D"true" Name=
+=3D"Book Title"/>
+   <w:LsdException Locked=3D"false" Priority=3D"37" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" Name=3D"Bibliography"/>
+   <w:LsdException Locked=3D"false" Priority=3D"39" SemiHidden=3D"true"
+    UnhideWhenUsed=3D"true" QFormat=3D"true" Name=3D"TOC Heading"/>
+   <w:LsdException Locked=3D"false" Priority=3D"41" Name=3D"Plain Table 1"/=
+>
+   <w:LsdException Locked=3D"false" Priority=3D"42" Name=3D"Plain Table 2"/=
+>
+   <w:LsdException Locked=3D"false" Priority=3D"43" Name=3D"Plain Table 3"/=
+>
+   <w:LsdException Locked=3D"false" Priority=3D"44" Name=3D"Plain Table 4"/=
+>
+   <w:LsdException Locked=3D"false" Priority=3D"45" Name=3D"Plain Table 5"/=
+>
+   <w:LsdException Locked=3D"false" Priority=3D"40" Name=3D"Grid Table Ligh=
+t"/>
+   <w:LsdException Locked=3D"false" Priority=3D"46" Name=3D"Grid Table 1 Li=
+ght"/>
+   <w:LsdException Locked=3D"false" Priority=3D"47" Name=3D"Grid Table 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"48" Name=3D"Grid Table 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"49" Name=3D"Grid Table 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"50" Name=3D"Grid Table 5 Da=
+rk"/>
+   <w:LsdException Locked=3D"false" Priority=3D"51" Name=3D"Grid Table 6 Co=
+lorful"/>
+   <w:LsdException Locked=3D"false" Priority=3D"52" Name=3D"Grid Table 7 Co=
+lorful"/>
+   <w:LsdException Locked=3D"false" Priority=3D"46"
+    Name=3D"Grid Table 1 Light Accent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"47" Name=3D"Grid Table 2 Ac=
+cent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"48" Name=3D"Grid Table 3 Ac=
+cent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"49" Name=3D"Grid Table 4 Ac=
+cent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"50" Name=3D"Grid Table 5 Da=
+rk Accent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"51"
+    Name=3D"Grid Table 6 Colorful Accent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"52"
+    Name=3D"Grid Table 7 Colorful Accent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"46"
+    Name=3D"Grid Table 1 Light Accent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"47" Name=3D"Grid Table 2 Ac=
+cent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"48" Name=3D"Grid Table 3 Ac=
+cent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"49" Name=3D"Grid Table 4 Ac=
+cent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"50" Name=3D"Grid Table 5 Da=
+rk Accent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"51"
+    Name=3D"Grid Table 6 Colorful Accent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"52"
+    Name=3D"Grid Table 7 Colorful Accent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"46"
+    Name=3D"Grid Table 1 Light Accent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"47" Name=3D"Grid Table 2 Ac=
+cent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"48" Name=3D"Grid Table 3 Ac=
+cent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"49" Name=3D"Grid Table 4 Ac=
+cent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"50" Name=3D"Grid Table 5 Da=
+rk Accent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"51"
+    Name=3D"Grid Table 6 Colorful Accent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"52"
+    Name=3D"Grid Table 7 Colorful Accent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"46"
+    Name=3D"Grid Table 1 Light Accent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"47" Name=3D"Grid Table 2 Ac=
+cent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"48" Name=3D"Grid Table 3 Ac=
+cent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"49" Name=3D"Grid Table 4 Ac=
+cent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"50" Name=3D"Grid Table 5 Da=
+rk Accent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"51"
+    Name=3D"Grid Table 6 Colorful Accent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"52"
+    Name=3D"Grid Table 7 Colorful Accent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"46"
+    Name=3D"Grid Table 1 Light Accent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"47" Name=3D"Grid Table 2 Ac=
+cent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"48" Name=3D"Grid Table 3 Ac=
+cent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"49" Name=3D"Grid Table 4 Ac=
+cent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"50" Name=3D"Grid Table 5 Da=
+rk Accent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"51"
+    Name=3D"Grid Table 6 Colorful Accent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"52"
+    Name=3D"Grid Table 7 Colorful Accent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"46"
+    Name=3D"Grid Table 1 Light Accent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"47" Name=3D"Grid Table 2 Ac=
+cent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"48" Name=3D"Grid Table 3 Ac=
+cent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"49" Name=3D"Grid Table 4 Ac=
+cent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"50" Name=3D"Grid Table 5 Da=
+rk Accent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"51"
+    Name=3D"Grid Table 6 Colorful Accent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"52"
+    Name=3D"Grid Table 7 Colorful Accent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"46" Name=3D"List Table 1 Li=
+ght"/>
+   <w:LsdException Locked=3D"false" Priority=3D"47" Name=3D"List Table 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"48" Name=3D"List Table 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"49" Name=3D"List Table 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"50" Name=3D"List Table 5 Da=
+rk"/>
+   <w:LsdException Locked=3D"false" Priority=3D"51" Name=3D"List Table 6 Co=
+lorful"/>
+   <w:LsdException Locked=3D"false" Priority=3D"52" Name=3D"List Table 7 Co=
+lorful"/>
+   <w:LsdException Locked=3D"false" Priority=3D"46"
+    Name=3D"List Table 1 Light Accent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"47" Name=3D"List Table 2 Ac=
+cent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"48" Name=3D"List Table 3 Ac=
+cent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"49" Name=3D"List Table 4 Ac=
+cent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"50" Name=3D"List Table 5 Da=
+rk Accent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"51"
+    Name=3D"List Table 6 Colorful Accent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"52"
+    Name=3D"List Table 7 Colorful Accent 1"/>
+   <w:LsdException Locked=3D"false" Priority=3D"46"
+    Name=3D"List Table 1 Light Accent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"47" Name=3D"List Table 2 Ac=
+cent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"48" Name=3D"List Table 3 Ac=
+cent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"49" Name=3D"List Table 4 Ac=
+cent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"50" Name=3D"List Table 5 Da=
+rk Accent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"51"
+    Name=3D"List Table 6 Colorful Accent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"52"
+    Name=3D"List Table 7 Colorful Accent 2"/>
+   <w:LsdException Locked=3D"false" Priority=3D"46"
+    Name=3D"List Table 1 Light Accent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"47" Name=3D"List Table 2 Ac=
+cent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"48" Name=3D"List Table 3 Ac=
+cent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"49" Name=3D"List Table 4 Ac=
+cent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"50" Name=3D"List Table 5 Da=
+rk Accent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"51"
+    Name=3D"List Table 6 Colorful Accent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"52"
+    Name=3D"List Table 7 Colorful Accent 3"/>
+   <w:LsdException Locked=3D"false" Priority=3D"46"
+    Name=3D"List Table 1 Light Accent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"47" Name=3D"List Table 2 Ac=
+cent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"48" Name=3D"List Table 3 Ac=
+cent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"49" Name=3D"List Table 4 Ac=
+cent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"50" Name=3D"List Table 5 Da=
+rk Accent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"51"
+    Name=3D"List Table 6 Colorful Accent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"52"
+    Name=3D"List Table 7 Colorful Accent 4"/>
+   <w:LsdException Locked=3D"false" Priority=3D"46"
+    Name=3D"List Table 1 Light Accent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"47" Name=3D"List Table 2 Ac=
+cent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"48" Name=3D"List Table 3 Ac=
+cent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"49" Name=3D"List Table 4 Ac=
+cent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"50" Name=3D"List Table 5 Da=
+rk Accent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"51"
+    Name=3D"List Table 6 Colorful Accent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"52"
+    Name=3D"List Table 7 Colorful Accent 5"/>
+   <w:LsdException Locked=3D"false" Priority=3D"46"
+    Name=3D"List Table 1 Light Accent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"47" Name=3D"List Table 2 Ac=
+cent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"48" Name=3D"List Table 3 Ac=
+cent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"49" Name=3D"List Table 4 Ac=
+cent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"50" Name=3D"List Table 5 Da=
+rk Accent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"51"
+    Name=3D"List Table 6 Colorful Accent 6"/>
+   <w:LsdException Locked=3D"false" Priority=3D"52"
+    Name=3D"List Table 7 Colorful Accent 6"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Mention"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Smart Hyperlink"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Hashtag"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Unresolved Mention"/>
+   <w:LsdException Locked=3D"false" SemiHidden=3D"true" UnhideWhenUsed=3D"t=
+rue"
+    Name=3D"Smart Link"/>
+  </w:LatentStyles>
+ </xml><![endif]-->
+ <style>
+ <!--
+  /* Font Definitions */
+  @font-face
+ =09{font-family:"Cambria Math";
+ =09panose-1:2 4 5 3 5 4 6 3 2 4;
+ =09mso-font-charset:0;
+ =09mso-generic-font-family:roman;
+ =09mso-font-pitch:variable;
+ =09mso-font-signature:-536869121 1107305727 33554432 0 415 0;}
+ @font-face
+ =09{font-family:Calibri;
+ =09panose-1:2 15 5 2 2 2 4 3 2 4;
+ =09mso-font-charset:0;
+ =09mso-generic-font-family:swiss;
+ =09mso-font-pitch:variable;
+ =09mso-font-signature:-469750017 -1040178053 9 0 511 0;}
+ @font-face
+ =09{font-family:Aptos;
+ =09mso-font-charset:0;
+ =09mso-generic-font-family:swiss;
+ =09mso-font-pitch:variable;
+ =09mso-font-signature:536871559 3 0 0 415 0;}
+  /* Style Definitions */
+  p.MsoNormal, li.MsoNormal, div.MsoNormal
+ =09{mso-style-unhide:no;
+ =09mso-style-qformat:yes;
+ =09mso-style-parent:"";
+ =09margin:0cm;
+ =09mso-pagination:widow-orphan;
+ =09font-size:11.0pt;
+ =09font-family:"Calibri",sans-serif;
+ =09mso-fareast-font-family:Aptos;
+ =09mso-fareast-theme-font:minor-latin;}
+ h5
+ =09{mso-style-priority:9;
+ =09mso-style-unhide:no;
+ =09mso-style-qformat:yes;
+ =09mso-style-link:"Heading 5 Char";
+ =09mso-margin-top-alt:auto;
+ =09margin-right:0cm;
+ =09mso-margin-bottom-alt:auto;
+ =09margin-left:0cm;
+ =09mso-pagination:widow-orphan;
+ =09mso-outline-level:5;
+ =09font-size:10.0pt;
+ =09font-family:"Aptos",sans-serif;
+ =09mso-fareast-font-family:Aptos;
+ =09mso-fareast-theme-font:minor-latin;
+ =09mso-bidi-font-family:Aptos;}
+ a:link, span.MsoHyperlink
+ =09{mso-style-noshow:yes;
+ =09mso-style-priority:99;
+ =09color:#0563C1;
+ =09text-decoration:underline;
+ =09text-underline:single;}
+ a:visited, span.MsoHyperlinkFollowed
+ =09{mso-style-noshow:yes;
+ =09mso-style-priority:99;
+ =09color:#954F72;
+ =09text-decoration:underline;
+ =09text-underline:single;}
+ p.msonormal0, li.msonormal0, div.msonormal0
+ =09{mso-style-name:msonormal;
+ =09mso-style-unhide:no;
+ =09mso-margin-top-alt:auto;
+ =09margin-right:0cm;
+ =09mso-margin-bottom-alt:auto;
+ =09margin-left:0cm;
+ =09mso-pagination:widow-orphan;
+ =09font-size:12.0pt;
+ =09font-family:"Aptos",sans-serif;
+ =09mso-fareast-font-family:Aptos;
+ =09mso-fareast-theme-font:minor-latin;
+ =09mso-bidi-font-family:Aptos;}
+ span.EmailStyle18
+ =09{mso-style-type:personal;
+ =09mso-style-noshow:yes;
+ =09mso-style-unhide:no;
+ =09font-family:"Aptos",sans-serif;
+ =09mso-ascii-font-family:Aptos;
+ =09mso-hansi-font-family:Aptos;
+ =09color:windowtext;}
+ span.Heading5Char
+ =09{mso-style-name:"Heading 5 Char";
+ =09mso-style-noshow:yes;
+ =09mso-style-priority:9;
+ =09mso-style-unhide:no;
+ =09mso-style-locked:yes;
+ =09mso-style-link:"Heading 5";
+ =09mso-ansi-font-size:11.0pt;
+ =09mso-bidi-font-size:11.0pt;
+ =09font-family:"Aptos",sans-serif;
+ =09mso-ascii-font-family:Aptos;
+ =09mso-ascii-theme-font:minor-latin;
+ =09mso-fareast-font-family:"Times New Roman";
+ =09mso-fareast-theme-font:major-fareast;
+ =09mso-hansi-font-family:Aptos;
+ =09mso-hansi-theme-font:minor-latin;
+ =09mso-bidi-font-family:"Times New Roman";
+ =09mso-bidi-theme-font:major-bidi;
+ =09color:#0F4761;
+ =09mso-themecolor:accent1;
+ =09mso-themeshade:191;}
+ .MsoChpDefault
+ =09{mso-style-type:export-only;
+ =09mso-default-props:yes;
+ =09font-size:10.0pt;
+ =09mso-ansi-font-size:10.0pt;
+ =09mso-bidi-font-size:10.0pt;
+ =09mso-font-kerning:0pt;
+ =09mso-ligatures:none;}
+ @page WordSection1
+ =09{size:612.0pt 792.0pt;
+ =09margin:72.0pt 72.0pt 72.0pt 72.0pt;
+ =09mso-header-margin:36.0pt;
+ =09mso-footer-margin:36.0pt;
+ =09mso-paper-source:0;}
+ div.WordSection1
+ =09{page:WordSection1;}
+ -->
+ </style>
+ <!--[if gte mso 10]>
+ <style>
+  /* Style Definitions */
+  table.MsoNormalTable
+ =09{mso-style-name:"Table Normal";
+ =09mso-tstyle-rowband-size:0;
+ =09mso-tstyle-colband-size:0;
+ =09mso-style-noshow:yes;
+ =09mso-style-priority:99;
+ =09mso-style-parent:"";
+ =09mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+ =09mso-para-margin:0cm;
+ =09mso-pagination:widow-orphan;
+ =09font-size:10.0pt;
+ =09font-family:"Times New Roman",serif;}
+ </style>
+ <![endif]-->
+ <meta content=3D"text/html;charset=3Dwindows-1252" http-equiv=3D"Content-T=
+ype"></head><body lang=3D"EN-IN" link=3D"#0563C1" style=3D"tab-interval:36.=
+0pt; word-wrap:break-word" vlink=3D"#954F72"><!--[if !mso 9]><!--><span sty=
+le=3D'font-size:0px;max-width: 0px;max-height: 0px;mso-hide:all;display:blo=
+ck;'>  </span><!--<![endif]-->
+=20
+ <div class=3D"WordSection1" style=3D"page:WordSection1;">
+=20
+=20
+ <p class=3D"MsoNormal" style=3D"mso-style-unhide:no;   mso-style-qformat:y=
+es;   mso-style-parent:'';   margin:0cm;   mso-pagination:widow-orphan;   f=
+ont-size:11.0pt;   font-family:'Calibri',sans-serif;   mso-fareast-font-fam=
+ily:Aptos;   mso-fareast-theme-font:minor-latin;"><span lang=3D"EN-US" styl=
+e=3D"mso-ansi-language:EN-US"><O:P>&nbsp;</O:P></span></p>
+=20
+ <p class=3D"MsoNormal" style=3D"mso-style-unhide:no;   mso-style-qformat:y=
+es;   mso-style-parent:'';   margin:0cm;   mso-pagination:widow-orphan;   f=
+ont-size:11.0pt;   font-family:'Calibri',sans-serif;   mso-fareast-font-fam=
+ily:Aptos;   mso-fareast-theme-font:minor-latin;"><span lang=3D"EN-US" styl=
+e=3D"mso-ansi-language:EN-US"><!--[if gte vml 1]><v:shapetype
+  id=3D"_x0000_t75" coordsize=3D"21600,21600" o:spt=3D"75" o:preferrelative=
+=3D"t"
+  path=3D"m@4@5l@4@11@9@11@9@5xe" filled=3D"f" stroked=3D"f">
+  <v:stroke joinstyle=3D"miter"/>
+  <v:formulas>
+   <v:f eqn=3D"if lineDrawn pixelLineWidth 0"/>
+   <v:f eqn=3D"sum @0 1 0"/>
+   <v:f eqn=3D"sum 0 0 @1"/>
+   <v:f eqn=3D"prod @2 1 2"/>
+   <v:f eqn=3D"prod @3 21600 pixelWidth"/>
+   <v:f eqn=3D"prod @3 21600 pixelHeight"/>
+   <v:f eqn=3D"sum @0 0 1"/>
+   <v:f eqn=3D"prod @6 1 2"/>
+   <v:f eqn=3D"prod @7 21600 pixelWidth"/>
+   <v:f eqn=3D"sum @8 21600 0"/>
+   <v:f eqn=3D"prod @7 21600 pixelHeight"/>
+   <v:f eqn=3D"sum @10 21600 0"/>
+  </v:formulas>
+  <v:path o:extrusionok=3D"f" gradientshapeok=3D"t" o:connecttype=3D"rect"/=
+>
+  <o:lock v:ext=3D"edit" aspectratio=3D"t"/>
+ </v:shapetype><v:shape id=3D"Picture_x0020_2" o:spid=3D"_x0000_i1025" type=
+=3D"#_x0000_t75"
+  alt=3D"" style=3D'width:549.5pt;height:12in'>
+  <v:imagedata src=3D"Hack%20Learn%20%20Get%20a%20Chance%20to%20Win%20Cash%=
+20Prize%20_files/image001.jpg"
+   o:href=3D"cid:image003.jpg@01DC00B5.EEEF6820"/>
+ </v:shape><![endif]--><img alt=3D"Hack%20Learn%20%20Get%20a%20Chance%20to%=
+20Win%20Cash%20Prize%20_files/image001.jpg" height=3D"1152" src=3D"https://=
+stratus.campaign-image.in/images/1753891398878_1_zc_v1_205167000199009611.j=
+pg" style=3D"height:12in;width:7.631in" v:shapes=3D"Picture_x0020_2" width=
+=3D"733"><O:P></O:P></span></p>
+=20
+ <p class=3D"MsoNormal" style=3D"mso-style-unhide:no;   mso-style-qformat:y=
+es;   mso-style-parent:'';   margin:0cm;   mso-pagination:widow-orphan;   f=
+ont-size:11.0pt;   font-family:'Calibri',sans-serif;   mso-fareast-font-fam=
+ily:Aptos;   mso-fareast-theme-font:minor-latin;"><a href=3D"https://ftuwy-=
+zc1.maillist-manage.in/click/12d8e64cb6cf2ed2/12d8e64cb67e955d" style=3D"ms=
+o-style-noshow:yes;   mso-style-priority:99;   color:#0563C1;   text-decora=
+tion:underline;   text-underline:single;" zcurl_name=3D"l_0"><span lang=3D"=
+EN-US" style=3D"color:windowtext;mso-ansi-language:EN-US;text-decoration: n=
+one;text-underline:none"><!--[if gte vml 1]><v:shape id=3D"Picture_x0020_1"
+  o:spid=3D"_x0000_i1026" type=3D"#_x0000_t75" alt=3D"" style=3D'width:549.=
+5pt;height:106pt'>
+  <v:imagedata src=3D"Hack%20Learn%20%20Get%20a%20Chance%20to%20Win%20Cash%=
+20Prize%20_files/image002.jpg"
+   o:href=3D"cid:image004.jpg@01DC00B5.EEEF6820"/>
+ </v:shape><![endif]--><img alt=3D"Hack%20Learn%20%20Get%20a%20Chance%20to%=
+20Win%20Cash%20Prize%20_files/image002.jpg" border=3D"0" height=3D"141" src=
+=3D"https://stratus.campaign-image.in/images/1753891398884_2_zc_v1_20516700=
+0199009611.jpg" style=3D"height:1.472in;width:7.638in" v:shapes=3D"Picture_=
+x0020_1" width=3D"733"></span></a><span lang=3D"EN-US" style=3D"mso-ansi-la=
+nguage:EN-US"><O:P></O:P></span></p>
+=20
+=20
+ </div>
+=20
+=20
+=20
+        <meta content=3D"width=3Ddevice-width" name=3D"viewport">
+        <style>@media only screen and (max-device-width: 480px) {table[clas=
+s=3Dtmplfooter]{width:330px !important;max-width:320px !important; text-ali=
+gn:left;} table[class=3Dtmplheader]{width:330px !important; max-width:320px=
+ !important; text-align:left;} div[class=3Dtxtsize]{text-align:left} td[cla=
+ss=3Dtxtsize]{text-align:left}}
+        </style>
+
+<table cellpadding=3D"0" cellspacing=3D"0" id=3D"FOOTER" style=3D"backgroun=
+d-color:#f7f7f7;color:#333;font-size:11px;border-color:#f0f0f0;border-width=
+:1px;font-family:Arial;border-style:solid;" width=3D"100%"><tbody><tr><td>
+        <table align=3D"center" cellpadding=3D"9" cellspacing=3D"0" class=
+=3D"tmplfooter" id=3D"F_INNER" style=3D"padding:5px;width:600px;;color:inhe=
+rit;font-size:inherit;font-family:inherit;;text-align:center">
+        <tbody><tr><td>
+                <div class=3D"txtsize">
+               =20
+                <div style=3D"color:#333;font-size:11px;font-family:Arial;"=
+>This email was sent by <a href=3D"mailto:learner@futureskillsprime.in" id=
+=3D"FOOTERLINK" style=3D"color:#0000FF;font-size:11px;font-family:Arial;" t=
+arget=3D"_blank"><span style>learner@futureskillsprime.in</span></a> to <a =
+href=3D"mailto:ankithakunta2006@gmail.com" id=3D"FOOTERLINK" style=3D"color=
+:#0000FF;font-size:11px;font-family:Arial;" target=3D"_blank"><span style>a=
+nkithakunta2006@gmail.com</span></a></div>
+                        <div class=3D"txtsize" style=3D"padding:3px;padding=
+-left:0px;color:#333;font-size:11px;font-family:Arial;">Not interested? <a =
+href=3D"https://ftuwy-zc1.maillist-manage.in/ua/optout?od=3D3z72e5314e484b8=
+4c2758fbeb29235d6956e215b60c7026388b16aeffec78503c2&rd=3D12d8e64cb6cf2ed2&s=
+d=3D12d8e64cb6c6fc87&n=3D11699e4c1edd756" id=3D"FOOTERLINK" rel=3D"nofollow=
+" style=3D"color:#0000FF;font-size:11px;font-family:Arial;" target=3D"_blan=
+k"><span style>Unsubscribe</span></a> | <a href=3D"https://ftuwy-zc1.mailli=
+st-manage.in/ua/commpref?od=3D3z72e5314e484b84c2758fbeb29235d6956e215b60c70=
+26388b16aeffec78503c2&rd=3D12d8e64cb6cf2ed2&sd=3D12d8e64cb6c6fc87&n=3D11699=
+e4c1edd756" id=3D"FOOTERLINK" rel=3D"nofollow" style=3D"color:#0000FF;font-=
+size:11px;font-family:Arial;" target=3D"_blank"><span id=3D"f11p">Manage Pr=
+eference</span></a> | <a href=3D"https://ftuwy-zc1.maillist-manage.in/ua/up=
+c?upd=3D12d8e64cb2cb4eb7&r=3D12d8e64cb6cf2ed2&n=3D11699e4c1edd756&od=3D3z72=
+e5314e484b84c2758fbeb29235d6956e215b60c7026388b16aeffec78503c2" id=3D"FOOTE=
+RLINK" rel=3D"nofollow" style=3D"color:#0000FF;font-size:11px;font-family:A=
+rial;" target=3D"_blank"><span style>Update profile</span></a> =20
+                        </div>
+                        <div data-id=3D"listdescription" style=3D"margin-to=
+p:5px;color:#333;font-size:11px;font-family:Arial;"></div>
+                        <div class=3D"txtsize" id=3D"FOOTERADDRESS" style=
+=3D"padding:3px;padding-left:0px;color:#acacac;font-size:11px;font-family:A=
+rial;">  |  </div>
+<div class=3D"txtsize" id=3D"FOOTERIMPRINT" style=3D"padding:3px;padding-le=
+ft:0px;color:#acacac;font-size:11px;font-family:Arial;"></div>
+                        <div style=3D"margin-top:5px">   </div>
+<div class=3D"txtsize" id=3D"FOOTERPRIVACYTERMS" style=3D"padding:3px;paddi=
+ng-left:0px;word-break:break-word;line-height:12pt;color:#acacac;font-size:=
+11px;font-family:Arial;"></div>
+                       =20
+                </div>
+        </td></tr>
+</tbody></table>
+        </td></tr>
+</tbody></table>
+<img style=3D'visibility:hidden' src=3D"https://ftuwy-zc1.maillist-manage.i=
+n/click/12d8e64cb6cf2ed2/open.gif" alt=3D"" height=3D"1" width=3D"1"/><a st=
+yle=3D'visibility:hidden' href=3D"https://ftuwy-zc1.maillist-manage.in/clic=
+k/12d8e64cb6cf2ed2/12d8e64cb67e954b" alt=3D"" height=3D"1" width=3D"1"/></b=
+ody></html>
+------=_Part_3045565_1576958311.1753923806059--

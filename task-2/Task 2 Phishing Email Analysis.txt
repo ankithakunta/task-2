@@ -1,0 +1,15 @@
+# Task 2: Phishing Email Analysis
+
+## 🔍 Objective
+To identify and analyze phishing characteristics in a suspicious email sample.
+
+## 🛠 Tools Used
+- Email client (for viewing headers)
+- Online Email Header Analyzer (e.g., MXToolbox)
+- Text editor for documentation
+
+## 📌 What I Did
+- Collected a phishing email sample
+- Analyzed email headers using online tools
+- Detected spoofed email address and suspicious links
+- Identified urgent language and grammar errors
